@@ -1,0 +1,2 @@
+name = "arogyamitra-ai-frontend"
+entrypoints = ["src/main.js"]

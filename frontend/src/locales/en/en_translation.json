@@ -1,0 +1,141 @@
+{
+  "navbar": {
+    "brand_name": "Palle Arogya",
+    "brand_tag": "AI-Powered Rural Health Platform",
+    "dashboard_menu": "Dashboard menu",
+    "home": "Home",
+    "health_assistant": "Health Assistant",
+    "health_education": "Health Education",
+    "maternal_child_care": "Maternal & Child Care",
+    "first_aid": "First Aid"
+  },
+  "hero": {
+    "eyebrow": "Rural healthcare for every village",
+    "title": "Healthy Villages, Stronger Communities",
+    "copy": "AI-powered healthcare guidance in English, Telugu, and Hindi.",
+    "copy_small": "Speak or type symptoms, understand health risks, learn prevention basics, and find the right care path with a simple rural-first assistant.",
+    "check_health": "Start Health Check",
+    "health_education": "Health Education",
+    "slide_label": "Slide {{number}}",
+    "image_alt": "Healthy village healthcare banner"
+  },
+  "features": {
+    "cards": [
+      { "icon": "ST", "title": "Symptom Analysis", "description": "Voice and text inputs help villagers describe symptoms in simple language." },
+      { "icon": "AI", "title": "Disease Prediction", "description": "AI suggests possible conditions, risk level, and the right doctor specialization." },
+      { "icon": "ER", "title": "Emergency Alerts", "description": "Serious symptoms are highlighted with high-visibility urgent care guidance." },
+      { "icon": "MC", "title": "Maternal Care", "description": "Pregnancy-stage education supports safer awareness and timely checkups." },
+      { "icon": "CN", "title": "Child Nutrition", "description": "Age-wise food guidance supports healthy growth and vaccination awareness." },
+      { "icon": "HE", "title": "Health Education", "description": "Practical prevention cards explain common rural health concerns." },
+      { "icon": "GS", "title": "Government Schemes", "description": "A platform foundation for connecting families with public health programs." }
+    ]
+  },
+  "analysis": {
+    "panel_title": "AI Analysis Panel",
+    "empty_desc": "Submit your symptoms to receive a health summary, risk badge, recommended specialist, and practical advice.",
+    "summary_eyebrow": "Health Summary",
+    "summary_title": "Analysis Result",
+    "detected_symptoms": "Detected Symptoms",
+    "possible_diseases": "Possible Conditions",
+    "risk_level": "Risk Level",
+    "doctor_recommendation": "Recommended Specialist",
+    "health_advice": "Advice"
+  },
+  "emergency": {
+    "title": "🚨 Emergency Health Alert",
+    "copy": "Your symptoms may require immediate medical attention.",
+    "action": "Please contact emergency healthcare services or visit the nearest hospital immediately.",
+    "disclaimer": "This system is not a substitute for professional medical care."
+  },
+  "doctors": {
+    "title": "Nearby Doctors",
+    "empty_desc": "Google Maps search will be available once symptom analysis is ready.",
+    "open_maps_desc": "Open Google Maps to view nearby options.",
+    "open_maps_btn": "Open Google Maps"
+  },
+  "symptom_form": {
+    "speech_lang": "en-US",
+    "eyebrow": "Health Assistant",
+    "title": "Voice & text symptom input",
+    "copy": "Speak or type your symptoms, then submit for instant AI health analysis and doctor recommendations.",
+    "speak_btn": "Speak Symptoms",
+    "listening": "Listening...",
+    "label": "Describe your symptoms",
+    "placeholder": "I have fever, headache and body pain for two days.",
+    "submit_btn": "Submit Symptoms",
+    "analyzing": "Analyzing...",
+    "clear_btn": "Clear",
+    "disclaimer": "This system provides health guidance only. It is not a medical diagnosis.",
+    "voice_unsupported": "Voice input is not supported in this browser.",
+    "voice_unavailable": "Speech recognition is unavailable.",
+    "voice_listening": "Listening... please speak clearly.",
+    "voice_captured": "Voice captured successfully.",
+    "voice_error": "Could not capture voice. Please try again.",
+    "empty_error": "Please enter your symptoms."
+  },
+  "home": {
+    "how_it_works": "How it works",
+    "steps_title": "From symptoms to doctor recommendations in 3 easy steps",
+    "step1": "Enter symptoms using voice or text.",
+    "step2": "AI analyzes symptoms and estimates risk.",
+    "step3": "Review advice and the recommended specialist."
+  },
+  "health_education": {
+    "eyebrow": "Health Education Center",
+    "title": "Prevention and awareness for everyday village health",
+    "subtitle": "Simple, practical cards for common health topics. Expand each card to view key actions.",
+    "cards": [
+      { "icon": "DG", "title": "Dengue Prevention", "description": "Reduce mosquito breeding and protect your family.", "points": ["Avoid stagnant water", "Use mosquito nets", "Wear protective clothing"] },
+      { "icon": "DB", "title": "Diabetes Awareness", "description": "Support daily habits that help manage blood sugar risk.", "points": ["Balanced diet", "Regular exercise", "Blood sugar monitoring"] },
+      { "icon": "BP", "title": "Hypertension Awareness", "description": "Learn steps that support healthy blood pressure.", "points": ["Reduce salt intake", "Monitor blood pressure", "Maintain healthy lifestyle"] },
+      { "icon": "WH", "title": "Women's Health", "description": "Encourage preventive care and nutrition awareness.", "points": ["Regular checkups", "Nutritional awareness", "Maternal care"] },
+      { "icon": "CH", "title": "Child Nutrition", "description": "Support growth with food, vaccines, and monitoring.", "points": ["Balanced meals", "Vaccinations", "Growth monitoring"] }
+    ]
+  },
+  "maternal_child": {
+    "eyebrow": "Maternal & Child Health Assistant",
+    "title": "Guidance for pregnancy and child nutrition",
+    "subtitle": "Educational guidance only, designed to encourage timely checkups and healthy routines.",
+    "disclaimer": "Educational guidance only. This page does not provide medical diagnosis.",
+    "pregnancy": {
+      "eyebrow": "Pregnancy Care",
+      "title": "Pregnancy Care",
+      "cards": [
+        { "icon": "T1", "title": "First Trimester", "description": "Early pregnancy awareness and healthy routines.", "points": ["Nutrition tips", "Hydration", "Regular checkups"] },
+        { "icon": "T2", "title": "Second Trimester", "description": "Support healthy body changes and monitoring.", "points": ["Healthy weight gain", "Exercise guidance", "Medical monitoring"] },
+        { "icon": "T3", "title": "Third Trimester", "description": "Prepare for birth and know important warning signs.", "points": ["Birth preparation", "Warning signs", "Hospital readiness"] }
+      ]
+    },
+    "nutrition": {
+      "eyebrow": "Child Nutrition",
+      "title": "Child Nutrition",
+      "cards": [
+        { "icon": "0-6", "title": "0-6 Months", "description": "Early infant feeding guidance.", "points": ["Breastfeeding guidance"] },
+        { "icon": "6-24", "title": "6-24 Months", "description": "Introduce safe, age-appropriate foods.", "points": ["Complementary feeding"] },
+        { "icon": "2-5", "title": "2-5 Years", "description": "Support growth with varied meals.", "points": ["Balanced nutrition"] },
+        { "icon": "SCH", "title": "School Age", "description": "Build healthy eating habits for active children.", "points": ["Healthy food habits"] }
+      ]
+    }
+  },
+  "first_aid": {
+    "eyebrow": "First Aid Assistance",
+    "title": "Safe first aid basics for common minor injuries",
+    "subtitle": "Realistic, simple steps for minor situations while keeping professional care in view.",
+    "note_title": "Educational guidance only.",
+    "note_copy": "Seek medical attention when symptoms worsen.",
+    "cards": [
+      { "icon": "CT", "title": "Minor Cuts", "description": "Basic care for small wounds.", "points": ["Clean wound", "Apply pressure", "Cover with sterile bandage"] },
+      { "icon": "BR", "title": "Minor Burns", "description": "Cool and protect a small burn area.", "points": ["Cool running water", "Protect burn area"] },
+      { "icon": "NB", "title": "Nosebleeds", "description": "Simple positioning and pressure steps.", "points": ["Sit upright", "Lean forward", "Apply pressure"] },
+      { "icon": "IB", "title": "Insect Bites", "description": "Clean and calm the affected area.", "points": ["Wash area", "Apply cold compress"] },
+      { "icon": "SP", "title": "Sprains", "description": "Reduce strain and swelling.", "points": ["Rest", "Ice", "Compression", "Elevation"] }
+    ]
+  },
+  "common": {
+    "expand": "Expand",
+    "show_less": "Show Less"
+  },
+  "language_switcher": {
+    "label": "Language"
+  }
+}
